@@ -1,0 +1,9 @@
+# Secrets and runtime junk must never enter an entry.
+makefun-keypair.json
+*keypair*.json
+credentials
+PENTING/
+node_modules/
+output/
+scratch/
+__pycache__/
